@@ -1,0 +1,16 @@
+.hero{
+    color: silver;
+    font-style:italic;
+}
+
+#queen{
+    color: greenyellow;
+    font-style:italic;
+}
+.CLR{
+  background-color: lightslategray;
+}
+
+dl{
+    background-color: yellow;
+}

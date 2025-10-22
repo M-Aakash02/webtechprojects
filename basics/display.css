@@ -1,0 +1,25 @@
+*{
+     font-family: "Playfair Display", serif;
+}
+h1{
+    display: block;
+    background-color:red ;
+}
+span{
+    display: inline-block;
+    background-color: aquamarine;
+}
+img{
+    height: 500PX;
+    width: 500PX;
+
+}
+header{
+    display: inline;
+}
+a{
+    display: inline-block;
+}
+iframe{
+    display: block;
+}

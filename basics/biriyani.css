@@ -1,0 +1,28 @@
+body{
+    background-color: lightskyblue;
+}
+h1{
+    color: red;
+    text-align: center;
+}
+.ols{
+    color: darkblue;
+    font-size: x-large;
+    font-style: italic;
+}
+#clr{
+    color: red;
+}
+h3{
+    color: red;
+}
+ul{
+    color: rgb(114, 17, 232);
+    font-size: x-large;
+    font-style: italic;
+}
+.center {
+   height: 30%;
+   width: 30%;
+}
+  

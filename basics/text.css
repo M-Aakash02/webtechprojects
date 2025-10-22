@@ -1,0 +1,33 @@
+#rcb{
+    color: red;
+    font-size: 50px;
+    font-weight: 1000; /*thickness of the font */
+    text-align: center;
+   
+    text-transform: uppercase;
+    text-shadow: -25px 12px 10px  black;
+    transition: 3s;
+}
+#rm{
+    color: rgb(227, 36, 138);
+    text-align: left;
+    font-size: 100px;
+     font-weight: 1000;
+    text-transform: lowercase;
+    text-shadow: 25px 25px 5px blueviolet;
+    letter-spacing: 15px;
+
+}
+#mc{
+    color: blue;
+    text-align: right;
+    font-size: 100px;
+    font-weight: 400;
+    text-transform: capitalize;
+    text-shadow: -25px -25px 4px red;
+}
+#rcb:hover{
+    color: chartreuse;
+    font-size: 20px;
+     letter-spacing: 15px;
+}
